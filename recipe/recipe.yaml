@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "11.0.0"
+  version: "11.1.0"
 
 package:
   name: http-router
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/h/http-router/http_router-${{ version }}.tar.gz
-  sha256: fc680038846586409ab8dc12c9bc317a624501c92449049e751e5c02645cf7da
+  sha256: b74207662bb8a68aea9aa656bb48c8991077b7a11c34777763d89c37478b828f
 
 build:
   number: 0
